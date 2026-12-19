@@ -1,0 +1,11 @@
+{
+  "title": "Handle With Care",
+  "description": "A challenging physics platformer where players guide a fragile glass sheet through hazardous environments using precise movement and independent hand controls.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
